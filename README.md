@@ -37,4 +37,4 @@ React、TypeScript、Vite 与 Tailwind CSS 构成静态前端。客户端以哈�
 
 ## GitHub Pages
 
-生产地址为 <https://lccs02.github.io/cs-World-Explorer/>。在 Settings → Pages 中选择 GitHub Actions。推送到 main 会触发 **Publish World Explorer to Pages**，也可在 Actions 中手动运行。工作流执行单元测试、离线数据核验和静态构建，并发布 dist 目录。本站源码包没有绑定到特定账号或仓库。
+网站地址为 <https://lccs02.github.io/cs-World-Explorer/>。仓库从 `gh-pages` 分支的根目录发布。推送到 `main` 时，GitHub Actions 会运行测试、核验数据并构建网站，再将构建产物同步到 `gh-pages` 并请求发布。也可以在 Actions 中从 `main` 手动运行 **Publish World Explorer to Pages**。
